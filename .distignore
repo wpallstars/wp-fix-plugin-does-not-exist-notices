@@ -13,6 +13,7 @@ CLAUDE.md
 CONTRIBUTING.md
 CHANGELOG.md
 README.md
+docs
 build.sh
 build
 vendor
