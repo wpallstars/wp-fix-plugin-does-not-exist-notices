@@ -4,7 +4,7 @@ Tags: plugin file does not exist, missing plugins, deactivated due to an error, 
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -45,13 +45,8 @@ No. Once the message is gone, you can deactivate and delete it. Keep it if you w
 
 == Changelog ==
 
-= 3.0.0 =
-* Rewritten as one small file that runs only on the Plugins screen.
-* Explains the message below WordPress's own and lists the plugins it switched off.
-* Removes leftover "Recently active" and uninstall entries for deleted plugins.
-* Removed the "Remove Notice" link: WordPress switches missing plugins off on the same page load, so the link always reported a failure.
-* Removed the update source chooser and the code that cleared every plugin's update cache and the whole object cache on each visit to the Plugins screen.
-* Removed the made-up ratings and install counts from the plugin details popup.
-* Requires WordPress 6.2 and PHP 7.4.
+= 3.0.1 =
+* Excluded repository metrics and badge files (`docs/`) and `CLAUDE.md` from the release zip.
+* Repository maintenance: added README metrics badges and pinned the GitHub issue-triage workflow to aidevops v3.39.470.
 
 Older versions: see CHANGELOG.md on GitHub.

@@ -3,7 +3,7 @@
  * Plugin Name:       Fix 'Plugin file does not exist' Notices
  * Plugin URI:        https://github.com/wpallstars/wp-fix-plugin-does-not-exist-notices
  * Description:       Explains the "Plugin file does not exist" message on the Plugins screen and cleans up what deleted plugins leave behind.
- * Version:           3.0.0
+ * Version:           3.0.1
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Marcus Quinn
