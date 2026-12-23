@@ -21,11 +21,11 @@ on:
 
 jobs:
   triage:
-    uses: marcusquinn/aidevops/.github/workflows/issue-triage-gate-reusable.yml@79aa9675f6a22fba07e09d53e791ccc5d7de8fda
+    uses: marcusquinn/aidevops/.github/workflows/issue-triage-gate-reusable.yml@ba5459e40904368228a33c3ef7ee0cf23b7dbd1c
     # GH#20976: `secrets: inherit` only works within the same GitHub account/org.
     # The optional read token fetches the scanner from a private framework mirror.
     secrets:
       AIDEVOPS_READ_TOKEN: ${{ secrets.AIDEVOPS_READ_TOKEN }}
     with:
       # Keep this equal to the ref on `uses:` so the scanner is pinned with the reusable YAML.
-      aidevops_ref: 79aa9675f6a22fba07e09d53e791ccc5d7de8fda
+      aidevops_ref: ba5459e40904368228a33c3ef7ee0cf23b7dbd1c
