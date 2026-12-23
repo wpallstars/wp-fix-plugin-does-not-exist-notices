@@ -1,7 +1,9 @@
 All notable changes to this project should be documented both here and in the main Readme files.
 
 #### [3.0.1] - 2026-12-23
+
 #### Changed
+
 - Excluded `docs/` (repository metrics and badges) and `CLAUDE.md` from the release zip (`.distignore`).
 - Added `CLAUDE.md` agent guide pointer, README repository metrics badges, and GitHub issue-triage workflow pinned to aidevops `v3.39.470`.
 
